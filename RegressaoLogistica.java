@@ -21,7 +21,7 @@ public class RegressaoLogistica {
         // programa real cmc aq
         System.out.println("itens | treino (ms) | classificar (ms) | dados (MB) | acerto");
 
-        for (int d : new int[]{1000, 10000, 100000, 1000000}) {   // cada tamanho de tst
+        for (int d : new int[]{1000, 10000, 100000, 1000000}) {   // cada tamanho de tst - OBS: TAMANHO 1mi consome 1.7gb RAM, se alterar para mais, é sua conta em risco
             long antes = memoriaUsada();                    // memória antes de criar os dados
             double[][] x = gerarDados(d, r);                // tabela de d itens x N características
             int[] y = gerarRespostas(x, regra, r);          // resposta certa (0 ou 1) de cada item
